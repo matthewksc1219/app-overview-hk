@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>應用程式總覽 App Overview HK｜一撳入到每個程式</title>
-<meta name="description" content="Kenny 全部 53 個應用程式總覽：SEN 學習、機構平台、工具、媒體、考試進修、社區服務，搜尋篩選，一撳入到程式同 GitHub。">
+<meta name="description" content="Kenny 全部 58 個應用程式總覽：SEN 學習、機構平台、工具、媒體、考試進修、社區服務，搜尋篩選，一撳入到程式同 GitHub。">
 <meta property="og:title" content="應用程式總覽 App Overview HK">
-<meta property="og:description" content="53 個程式分六類，搜尋篩選，一撳入到每個程式同 GitHub。">
+<meta property="og:description" content="58 個程式分六類，搜尋篩選，一撳入到每個程式同 GitHub。">
 <meta property="og:type" content="website">
 <meta property="og:image" content="icons/icon-512.png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -99,7 +99,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.92em;text-align:center}
 <footer><p id="t-foot"></p></footer>
 </div>
 <script>
-const APP_VERSION="1.3.0";
+const APP_VERSION="1.4.0";
 const GH="https://github.com/matthewksc1219/";
 // [cat,status,version,nameHant,nameHans,nameEn,descHant,descHans,descEn,appUrl,repoName]
 const APPS=[
@@ -111,7 +111,7 @@ const APPS=[
 ["sen","live","v2.0.0","奇幻數字探險樂園","奇幻数字探险乐园","Number Adventure Park","數字地圖、十格陣、位值積木，三語發音跟讀學數學。","数字地图、十格阵、位值积木，三语发音跟读学数学。","Number maps, ten-frames and place-value blocks with trilingual audio.","https://matthewksc1219.github.io/number-adventure-park/","number-adventure-park"],
 ["sen","repo","—","每日圖卡表","每日图卡表","SEN Visual Timetable","SEN 每日流程圖卡表，幫小朋友睇住一日安排。","SEN 每日流程图卡表，帮小朋友看清一日安排。","Visual daily timetable cards for SEN learners.",null,"sen-visual-schedule"],
 ["sen","live","—","伴讀 HK","伴读 HK","BanDu HK","家長陪子女溫習：K1 至中六、照顧 SEN 需要，默書助手同今日溫習，資料只存裝置。","家长陪子女温习：K1 至中六、照顾 SEN 需要，默书助手和今日温习，资料只存装置。","Parent-child revision platform for K1 to S6, SEN-friendly, dictation helper, data stays on device.","https://matthewksc1219.github.io/bandu-hk/","bandu-hk"],
-["sen","building","v0.1.0","365 聖經漫畫大冒險","365 圣经漫画大冒险","BibleYear Quest","一年讀完整本聖經漫畫旅程：三程度路線、七個 SEN 版本，首 30 日原型製作中。","一年读完整本圣经漫画旅程：三程度路线、七个 SEN 版本，首 30 日原型制作中。","One-year Bible comic journey: three levels, seven SEN versions, first-30-days prototype.",null,null],
+["sen","live","v0.3.0","365 聖經漫畫大冒險","365 圣经漫画大冒险","BibleYear Quest","一年讀完整本聖經漫畫旅程：三程度、七 SEN 版本、冒險地圖同真旁白，首 30 日已上線。","一年读完整本圣经漫画旅程：三程度、七 SEN 版本、冒险地图和真旁白，首 30 日已上线。","One-year Bible comic journey: three levels, seven SEN versions, adventure map, real narration.","https://matthewksc1219.github.io/bibleyear-quest/","bibleyear-quest"],
 ["org","repo","v1.4.0","聚好管家","聚好管家","GatherSteward","教會／機構活動報名、點名、義工排班、奉獻紀錄同報表，零廣告。","教会／机构活动报名、点名、义工排班、奉献记录和报表，零广告。","Church and NGO events, attendance, rosters, giving records and reports. No ads.",null,"gathersteward"],
 ["org","live","v1.1.0","學伴橋","学伴桥","LearnBridge Hub","SEN／兒童學習機構後台：派功課、全班進度、家長週報，零追蹤。","SEN／儿童学习机构后台：派功课、全班进度、家长周报，零追踪。","SEN learning hub for teachers: assignments, class progress, parent reports.","https://matthewksc1219.github.io/learnbridge-hub/","learnbridge-hub"],
 ["org","live","v1.0.0","護老伴","护老伴","CareMate HK","長者照顧者平台：藥物庫存、覆診清單、社區資源、緊急聯絡卡。","长者照顾者平台：药物库存、复诊清单、社区资源、紧急联络卡。","Elder-care companion: medication stock, clinic checklists, community resources.","https://matthewksc1219.github.io/caremate-hk/","caremate-hk"],
@@ -135,10 +135,10 @@ const APPS=[
 ["tools","repo","—","QR安心掃","QR安心扫","QR Safety Check","掃 QR 前先檢查連結安全，唔怕中伏。","扫 QR 前先检查连结安全，不怕中招。","Check QR link safety before opening.",null,"qr-safety-check"],
 ["tools","repo","v1.0.0","安心藥卡","安心药卡","Elder Medication Card","長者食藥卡，大字清楚，永不賣廣告。","长者食药卡，大字清楚，永不卖广告。","Medication card for elders. No ads, ever.",null,"elder-care-card"],
 ["tools","internal","—","雲端檔案庫","云端档案库","Cloud File Vault","私人雲端檔案庫，密碼鎖＋復原碼，永不公開。","私人云端档案库，密码锁＋复原码，永不公开。","Private cloud file vault with password lock and recovery code.",null,null],
-["tools","live","v1.3.0","應用程式總覽","应用程式总览","App Overview HK","全部程式分六類總覽，搜尋篩選，一撳入到每個程式同 GitHub。","全部程式分六类总览，搜索筛选，一按进入每个程式和 GitHub。","All apps in six categories: search, filter, tap into each app or GitHub.","https://matthewksc1219.github.io/app-overview-hk/","app-overview-hk"],
+["tools","live","v1.4.0","應用程式總覽","应用程式总览","App Overview HK","全部程式分六類總覽，搜尋篩選，一撳入到每個程式同 GitHub。","全部程式分六类总览，搜索筛选，一按进入每个程式和 GitHub。","All apps in six categories: search, filter, tap into each app or GitHub.","https://matthewksc1219.github.io/app-overview-hk/","app-overview-hk"],
 ["media","repo","v1.3.1","光鹽創作台","光盐创作台","One-Stop Media Studio","一站式影片／圖片製作：創意工坊、劇本、分鏡、輸出成片。","一站式影片／图片制作：创意工坊、剧本、分镜、输出成片。","One-stop video and image studio from idea to finished film.",null,"one-stop-media-studio"],
 ["media","repo","v1.2.2","舊相回光","旧相回光","Mendlume Studio","相片修復同無損增強：褪色、刮痕、紅眼，本機優先。","相片修复和无损增强：褪色、刮痕、红眼，本机优先。","Photo restoration and lossless enhancement, on-device first.",null,"photo-enhance-pro"],
-["media","live","v1.3.0","精剪工坊","精剪工坊","EssenceCut Studio","AI 精華剪片＋「冇 Idea 救援站」，多語字幕、多軌精剪。","AI 精华剪片＋「没 Idea 救援站」，多语字幕、多轨精剪。","AI highlight editing with an idea-rescue station and multilingual subtitles.","https://matthewksc1219.github.io/essencecut-studio/","essencecut-studio"],
+["media","live","v1.4.0","精剪工坊","精剪工坊","EssenceCut Studio","AI 精華剪片＋「冇 Idea 救援站」，多語字幕、多軌精剪。","AI 精华剪片＋「没 Idea 救援站」，多语字幕、多轨精剪。","AI highlight editing with an idea-rescue station and multilingual subtitles.","https://matthewksc1219.github.io/essencecut-studio/","essencecut-studio"],
 ["media","private","v1.0.0","粵聲工坊","粤声工坊","Cantonese Content Studio","廣東話字幕、語音整理、短片包裝，幫教會機構批量做片。","广东话字幕、语音整理、短片包装，帮教会机构批量做片。","Cantonese subtitles, voice tidy-up and short-video packaging.",null,null],
 ["media","repo","v1.0.0","字幕三語通","字幕三语通","Trilingual Subtitle Assistant","繁簡英字幕助手，本地完成。","繁简英字幕助手，本地完成。","Traditional, Simplified and English subtitle assistant.",null,"subtitle-trilingual"],
 ["media","repo","v1.0.0","粵語聲記","粤语声记","Cantonese Voice Organizer","粵語語音整理，錄音變文字筆記。","粤语语音整理，录音变文字笔记。","Cantonese voice note organiser.",null,"cantonese-voice-organizer"],
@@ -152,6 +152,7 @@ const APPS=[
 ["community","repo","v1.0.0","通告小管家","通告小管家","School Notice Helper","學校通告家長助手，整理通告唔怕漏。","学校通告家长助手，整理通告不怕漏。","School notice helper for parents.",null,"school-notice-helper"],
 ["community","internal","原型","心安伴","心安伴","Xin An Ban","情緒陪伴內部原型：「唔使急，我陪你慢慢定落嚟」，唔公開。","情绪陪伴内部原型：「不用急，我陪你慢慢定下来」，不公开。","Emotional-companion internal prototype, not public.",null,null],
 ["community","internal","25/89 課","成長健康學堂","成长健康学堂","Sex Education Platform","幼兒至長者 89 課性教育教材，動畫學習卡，專家審核前唔公開。","幼儿至长者 89 课性教育教材，动画学习卡，专家审核前不公开。","89-lesson sex-education platform, pending expert review.",null,null],
+["community","live","—","性教育教材平台","性教育教材平台","Sex Education Platform HK","封閉系統：管理員加帳號、密碼登入、按年齡分層，教材待專家審核，公開頁只放登入封面。","封闭系统：管理员加账号、密码登录、按年龄分层，教材待专家审核，公开页只放登录封面。","Closed system: admin accounts, password login, age layers; materials pending expert review.","https://matthewksc1219.github.io/sex-education-demo-hk/","sex-education-demo-hk"],
 ["community","live","v1.3.1","暢行伴","畅行伴","AccessMate HK","輪椅路線逐段核查、巴士小巴官方實時到站、港鐵行程同求助大字卡，永不賣廣告。","轮椅路线逐段核查、巴士小巴官方实时到站、港铁行程和求助大字卡，永不卖广告。","Wheelchair route checks, live bus and minibus arrivals, MTR journey help. No ads.","https://matthewksc1219.github.io/accessmate-hk/","accessmate-hk"],
 ["community","repo","—","崇拜助手","崇拜助手","Church Worship Helper","教會崇拜助手，永不賣廣告。","教会崇拜助手，永不卖广告。","Church worship helper. No ads, ever.",null,"church-worship-helper"],
 ["community","internal","—","光鹽智能集團營運中心","光盐智能集团营运中心","LightSalt Operations Centre","光鹽智能集團內部營運平台，核心平台目標 2027 年上線。","光盐智能集团内部营运平台，核心平台目标 2027 年上线。","LightSalt internal operations platform, launching 2027.",null,null],
