@@ -1,4 +1,5 @@
 # 應用程式總覽 App Overview HK
+- v1.4.21（2026-12-20）：同步精剪工坊 CantonReel Studio v2.3.0（旁白錄製/TTS、字幕標題動畫、圖卡新聞範本）。
 
 Kenny 全部 69 個應用程式嘅公開總覽，一撳入到每個程式同 GitHub。
 
