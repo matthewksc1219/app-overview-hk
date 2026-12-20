@@ -99,7 +99,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.92em;text-align:center}
 <footer><p id="t-foot"></p></footer>
 </div>
 <script>
-const APP_VERSION="1.4.28";
+const APP_VERSION="1.4.29";
 const GH="https://github.com/matthewksc1219/";
 // [cat,status,version,nameHant,nameHans,nameEn,descHant,descHans,descEn,appUrl,repoName]
 const APPS=[
@@ -139,12 +139,12 @@ const APPS=[
 ["tools","repo","v1.0.1","證件相製作","证件相制作","HK ID Photo Maker","香港證件相製作，冇廣告、MIT 開源，公開倉庫。","香港证件相制作，无广告、MIT 开源，公开仓库。","Hong Kong ID photo maker. No ads, MIT, public repo.",null,"hk-id-photo-maker"],
 ["tools","repo","v1.0.0","QR 防騙檢查","QR 防骗检查","QR Anti-Scam Checker","掃 QR 前檢查連結防騙，冇廣告、MIT 開源，公開倉庫。","扫 QR 前检查连结防骗，无广告、MIT 开源，公开仓库。","Check QR links for scams before opening. No ads, MIT, public repo.",null,"qr-anti-scam-checker"],
 ["tools","private","—","雲端檔案庫","云端档案库","Cloud File Vault","私人雲端檔案庫，密碼鎖＋復原碼。私人倉庫只放程式碼，唔公開。","私人云端档案库，密码锁＋复原码。私人仓库只放程式码，不公开。","Private cloud file vault; private repository holds code only.",null,null],
-["tools","live","v1.4.28","應用程式總覽","应用程式总览","App Overview HK","全部程式分六類總覽，搜尋篩選，一撳入到每個程式同 GitHub。","全部程式分六类总览，搜索筛选，一按进入每个程式和 GitHub。","All apps in six categories: search, filter, tap into each app or GitHub.","https://matthewksc1219.github.io/app-overview-hk/","app-overview-hk"],
+["tools","live","v1.4.29","應用程式總覽","应用程式总览","App Overview HK","全部程式分六類總覽，搜尋篩選，一撳入到每個程式同 GitHub。","全部程式分六类总览，搜索筛选，一按进入每个程式和 GitHub。","All apps in six categories: search, filter, tap into each app or GitHub.","https://matthewksc1219.github.io/app-overview-hk/","app-overview-hk"],
 ["tools","live","—","TechMate HK","TechMate HK","TechMate HK","香港資訊科技人員工作平台，公開靜態 WebApp。","香港信息科技人员工作平台，公开静态 WebApp。","Hong Kong IT professionals work platform.","https://matthewksc1219.github.io/techmate-hk/","techmate-hk"],
 ["tools","internal","v1.0","智投終端","智投终端","InvestTerminal HK","專業投資系統：多屏版面、12+ AI Agent 分析、新聞情報同建議卡，模擬指示逐次確認。","专业投资系统：多屏版面、12+ AI Agent 分析、新闻情报和建议卡，模拟指示逐次确认。","Professional investment terminal: multi-screen, 12+ AI agents, news and suggestion cards.",null,null],
 ["media","repo","v1.4.0","光鹽創作台","光盐创作台","One-Stop Media Studio","一站式影片／圖片製作：創意工坊、劇本、分鏡、輸出成片。","一站式影片／图片制作：创意工坊、剧本、分镜、输出成片。","One-stop video and image studio from idea to finished film.",null,"one-stop-media-studio"],
 ["media","live","v1.2.3","舊相回光","旧相回光","Mendlume Studio","相片修復同無損增強：褪色、刮痕、紅眼，本機優先。","相片修复和无损增强：褪色、刮痕、红眼，本机优先。","Photo restoration and lossless enhancement, on-device first.","https://matthewksc1219.github.io/photo-enhance-pro/","photo-enhance-pro"],
-["media","live","v2.8.0","精剪工坊","精剪工坊","CantonReel Studio","長片精華剪接台 v2.8.0：項目封存、輸出歷史、私隱審計匯出、離線資源檢查、詞彙一致專名鎖定、講者顏色、片段動態預覽、快捷鍵練習。","长片精华剪接台 v2.8.0：项目封存、输出历史、私隐审计导出、离线资源检查、词汇一致专名锁定、讲者颜色、片段动态预览、快捷键练习。","Long-video highlights v2.8.0: project archive, export history, privacy audit export, offline resource check, glossary consistency and name locking, speaker colours, clip animated previews, shortcut practice.","https://matthewksc1219.github.io/essencecut-studio/","essencecut-studio"],
+["media","live","v2.9.0","精剪工坊","精剪工坊","CantonReel Studio","長片精華剪接台 v2.9.0：翻譯記憶、系列封面一致、範本庫、音訊波形編輯、字幕節奏分析、精華版本對比、匯出驗證、無障礙審計。","长片精华剪接台 v2.9.0：翻译记忆、系列封面一致、范本库、音频波形编辑、字幕节奏分析、精华版本对比、导出验证、无障碍审计。","Long-video highlights v2.9.0: translation memory, consistent series covers, template library, audio waveform editing, subtitle pacing analysis, highlight version comparison, export verification, accessibility audit.","https://matthewksc1219.github.io/essencecut-studio/","essencecut-studio"],
 ["media","repo","v1.0.1","粵聲工坊","粤声工坊","Cantonese Content Studio","廣東話字幕、語音整理、短片包裝，幫教會機構批量做片。冇廣告、MIT 開源，公開倉庫。","广东话字幕、语音整理、短片包装，帮教会机构批量做片。无广告、MIT 开源，公开仓库。","Cantonese subtitles, voice tidy-up and short-video packaging. No ads, MIT, public repo.",null,"cantonese-content-studio"],
 ["media","live","v1.1.1","字幕三語通","字幕三语通","Trilingual Subtitle Assistant","繁簡英字幕助手，本地完成。","繁简英字幕助手，本地完成。","Traditional, Simplified and English subtitle assistant.","https://matthewksc1219.github.io/subtitle-trilingual/","subtitle-trilingual"],
 ["media","live","v1.0.0","粵語聲記","粤语声记","Cantonese Voice Organizer","粵語語音整理，錄音變文字筆記。","粤语语音整理，录音变文字笔记。","Cantonese voice note organiser.","https://matthewksc1219.github.io/cantonese-voice-organizer/","cantonese-voice-organizer"],
