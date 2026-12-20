@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>應用程式總覽 App Overview HK｜一撳入到每個程式</title>
-<meta name="description" content="Kenny 全部 58 個應用程式總覽：SEN 學習、機構平台、工具、媒體、考試進修、社區服務，搜尋篩選，一撳入到程式同 GitHub。">
+<meta name="description" content="Kenny 全部 64 個應用程式總覽：SEN 學習、機構平台、工具、媒體、考試進修、社區服務，搜尋篩選，一撳入到程式同 GitHub。">
 <meta property="og:title" content="應用程式總覽 App Overview HK">
-<meta property="og:description" content="58 個程式分六類，搜尋篩選，一撳入到每個程式同 GitHub。">
+<meta property="og:description" content="64 個程式分六類，搜尋篩選，一撳入到每個程式同 GitHub。">
 <meta property="og:type" content="website">
 <meta property="og:image" content="icons/icon-512.png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -99,7 +99,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.92em;text-align:center}
 <footer><p id="t-foot"></p></footer>
 </div>
 <script>
-const APP_VERSION="1.4.3";
+const APP_VERSION="1.4.4";
 const GH="https://github.com/matthewksc1219/";
 // [cat,status,version,nameHant,nameHans,nameEn,descHant,descHans,descEn,appUrl,repoName]
 const APPS=[
@@ -113,6 +113,7 @@ const APPS=[
 ["sen","building","研究中","SEN 視覺時間表","SEN 视觉时间表","SEN Visual Timetable (research)","SEN 視覺時間表研究文件，程式製作中，公開倉庫。","SEN 视觉时间表研究文件，程式制作中，公开仓库。","SEN visual timetable research; app in development, public repo.",null,"sen-visual-timetable"],
 ["sen","live","—","伴讀 HK","伴读 HK","BanDu HK","家長陪子女溫習：K1 至中六、照顧 SEN 需要，默書助手同今日溫習，資料只存裝置。","家长陪子女温习：K1 至中六、照顾 SEN 需要，默书助手和今日温习，资料只存装置。","Parent-child revision platform for K1 to S6, SEN-friendly, dictation helper, data stays on device.","https://matthewksc1219.github.io/bandu-hk/","bandu-hk"],
 ["sen","live","v0.3.0","365 聖經漫畫大冒險","365 圣经漫画大冒险","BibleYear Quest","一年讀完整本聖經漫畫旅程：三程度、七 SEN 版本、冒險地圖同真旁白，首 30 日已上線。","一年读完整本圣经漫画旅程：三程度、七 SEN 版本、冒险地图和真旁白，首 30 日已上线。","One-year Bible comic journey: three levels, seven SEN versions, adventure map, real narration.","https://matthewksc1219.github.io/bibleyear-quest/","bibleyear-quest"],
+["sen","live","v1.0.0","SEN轉銜護照","SEN转衔护照","Transition Passport HK","家長自持化名轉銜檔案、SENCO 會議包、升小升中交接一頁紙，只存裝置唔上傳，冇廣告 MIT 開源。","家长自持化名转衔档案、SENCO 会议包、升小升中交接一页纸，只存装置不上载，无广告 MIT 开源。","Parent-held pseudonymous transition passport, SENCO meeting pack and one-page handover. On-device only, no ads, MIT.","https://matthewksc1219.github.io/transition-passport-hk/","transition-passport-hk"],
 ["org","repo","v1.4.0","聚好管家","聚好管家","GatherSteward","教會／機構活動報名、點名、義工排班、奉獻紀錄同報表，零廣告。","教会／机构活动报名、点名、义工排班、奉献记录和报表，零广告。","Church and NGO events, attendance, rosters, giving records and reports. No ads.",null,"gathersteward"],
 ["org","live","v1.1.0","學伴橋","学伴桥","LearnBridge Hub","SEN／兒童學習機構後台：派功課、全班進度、家長週報，零追蹤。","SEN／儿童学习机构后台：派功课、全班进度、家长周报，零追踪。","SEN learning hub for teachers: assignments, class progress, parent reports.","https://matthewksc1219.github.io/learnbridge-hub/","learnbridge-hub"],
 ["org","live","v1.0.0","護老伴","护老伴","CareMate HK","長者照顧者平台：藥物庫存、覆診清單、社區資源、緊急聯絡卡。","长者照顾者平台：药物库存、复诊清单、社区资源、紧急联络卡。","Elder-care companion: medication stock, clinic checklists, community resources.","https://matthewksc1219.github.io/caremate-hk/","caremate-hk"],
@@ -138,7 +139,7 @@ const APPS=[
 ["tools","repo","v1.0.1","證件相製作","证件相制作","HK ID Photo Maker","香港證件相製作，冇廣告、MIT 開源，公開倉庫。","香港证件相制作，无广告、MIT 开源，公开仓库。","Hong Kong ID photo maker. No ads, MIT, public repo.",null,"hk-id-photo-maker"],
 ["tools","repo","v1.0.0","QR 防騙檢查","QR 防骗检查","QR Anti-Scam Checker","掃 QR 前檢查連結防騙，冇廣告、MIT 開源，公開倉庫。","扫 QR 前检查连结防骗，无广告、MIT 开源，公开仓库。","Check QR links for scams before opening. No ads, MIT, public repo.",null,"qr-anti-scam-checker"],
 ["tools","private","—","雲端檔案庫","云端档案库","Cloud File Vault","私人雲端檔案庫，密碼鎖＋復原碼。私人倉庫只放程式碼，唔公開。","私人云端档案库，密码锁＋复原码。私人仓库只放程式码，不公开。","Private cloud file vault; private repository holds code only.",null,null],
-["tools","live","v1.4.3","應用程式總覽","应用程式总览","App Overview HK","全部程式分六類總覽，搜尋篩選，一撳入到每個程式同 GitHub。","全部程式分六类总览，搜索筛选，一按进入每个程式和 GitHub。","All apps in six categories: search, filter, tap into each app or GitHub.","https://matthewksc1219.github.io/app-overview-hk/","app-overview-hk"],
+["tools","live","v1.4.4","應用程式總覽","应用程式总览","App Overview HK","全部程式分六類總覽，搜尋篩選，一撳入到每個程式同 GitHub。","全部程式分六类总览，搜索筛选，一按进入每个程式和 GitHub。","All apps in six categories: search, filter, tap into each app or GitHub.","https://matthewksc1219.github.io/app-overview-hk/","app-overview-hk"],
 ["tools","live","—","TechMate HK","TechMate HK","TechMate HK","香港資訊科技人員工作平台，公開靜態 WebApp。","香港信息科技人员工作平台，公开静态 WebApp。","Hong Kong IT professionals work platform.","https://matthewksc1219.github.io/techmate-hk/","techmate-hk"],
 ["tools","internal","v1.0","智投終端","智投终端","InvestTerminal HK","專業投資系統：多屏版面、12+ AI Agent 分析、新聞情報同建議卡，模擬指示逐次確認。","专业投资系统：多屏版面、12+ AI Agent 分析、新闻情报和建议卡，模拟指示逐次确认。","Professional investment terminal: multi-screen, 12+ AI agents, news and suggestion cards.",null,null],
 ["media","repo","v1.4.0","光鹽創作台","光盐创作台","One-Stop Media Studio","一站式影片／圖片製作：創意工坊、劇本、分鏡、輸出成片。","一站式影片／图片制作：创意工坊、剧本、分镜、输出成片。","One-stop video and image studio from idea to finished film.",null,"one-stop-media-studio"],
@@ -163,7 +164,9 @@ const APPS=[
 ["community","live","v1.3.1","暢行伴","畅行伴","AccessMate HK","輪椅路線逐段核查、巴士小巴官方實時到站、港鐵行程同求助大字卡，永不賣廣告。","轮椅路线逐段核查、巴士小巴官方实时到站、港铁行程和求助大字卡，永不卖广告。","Wheelchair route checks, live bus and minibus arrivals, MTR journey help. No ads.","https://matthewksc1219.github.io/accessmate-hk/","accessmate-hk"],
 ["community","repo","—","崇拜助手","崇拜助手","Church Worship Helper","教會崇拜助手，永不賣廣告。","教会崇拜助手，永不卖广告。","Church worship helper. No ads, ever.",null,"church-worship-helper"],
 ["community","internal","—","光鹽智能集團營運中心","光盐智能集团营运中心","LightSalt Operations Centre","光鹽智能集團內部營運平台，核心平台目標 2027 年上線。","光盐智能集团内部营运平台，核心平台目标 2027 年上线。","LightSalt internal operations platform, launching 2027.",null,null],
-["community","internal","—","穩健投資研究台","稳健投资研究台","Investment Research Desk","唯讀股票研究、估值、回測同警報，待富途授權。","只读股票研究、估值、回测和警报，待富途授权。","Read-only stock research, valuation, backtests and alerts.",null,null]
+["community","internal","—","穩健投資研究台","稳健投资研究台","Investment Research Desk","唯讀股票研究、估值、回測同警報，待富途授權。","只读股票研究、估值、回测和警报，待富途授权。","Read-only stock research, valuation, backtests and alerts.",null,null],
+["community","live","v1.0.0","家傭溝通圖卡","家佣沟通图卡","HomeHelper Talk Cards HK","72 張圖卡廣東話／Tagalog／Bahasa 雙向溝通，大字全屏加朗讀，尊重勞工，唔做糧單考勤，冇廣告 MIT 開源。","72 张图卡广东话／Tagalog／Bahasa 双向沟通，大字全屏加朗读，尊重劳工，不做粮单考勤，无广告 MIT 开源。","72 talk cards in Cantonese, Tagalog and Bahasa for two-way communication, large-print display and read-aloud. No ads, MIT.","https://matthewksc1219.github.io/homehelper-talk-cards-hk/","homehelper-talk-cards-hk"],
+["community","building","v1.0.0","照顧者交更本","照顾者交更本","CareHandover HK","家庭照顧者交更、探訪、覆診一頁紙，本地優先唔上傳，冇廣告 MIT 開源。程式製作完成，上載中。","家庭照顾者交更、探访、复诊一页纸，本地优先不上载，无广告 MIT 开源。程式制作完成，上载中。","Caregiver handover, visit and clinic one-pager, local-first. No ads, MIT. Upload in progress.",null,"carehandover-hk"]
 ];
 const CATS=["sen","org","tools","media","exam","community"];
 const I18N={
