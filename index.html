@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>應用程式總覽 App Overview HK｜一撳入到每個程式</title>
-<meta name="description" content="Kenny 全部 64 個應用程式總覽：SEN 學習、機構平台、工具、媒體、考試進修、社區服務，搜尋篩選，一撳入到程式同 GitHub。">
+<meta name="description" content="Kenny 全部 66 個應用程式總覽：SEN 學習、機構平台、工具、媒體、考試進修、社區服務，搜尋篩選，一撳入到程式同 GitHub。">
 <meta property="og:title" content="應用程式總覽 App Overview HK">
-<meta property="og:description" content="64 個程式分六類，搜尋篩選，一撳入到每個程式同 GitHub。">
+<meta property="og:description" content="66 個程式分六類，搜尋篩選，一撳入到每個程式同 GitHub。">
 <meta property="og:type" content="website">
 <meta property="og:image" content="icons/icon-512.png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -99,7 +99,7 @@ footer{margin-top:44px;color:var(--muted);font-size:.92em;text-align:center}
 <footer><p id="t-foot"></p></footer>
 </div>
 <script>
-const APP_VERSION="1.4.7";
+const APP_VERSION="1.4.8";
 const GH="https://github.com/matthewksc1219/";
 // [cat,status,version,nameHant,nameHans,nameEn,descHant,descHans,descEn,appUrl,repoName]
 const APPS=[
@@ -107,19 +107,19 @@ const APPS=[
 ["sen","live","v2.0.0","小小歷史探索家","小小历史探索家","Little History Explorers","100 個歷史單元連動畫短片：中國古代、世界偉人、香港故事，K1–P3 SEN 雙語。","100 个历史单元连动画短片：中国古代、世界伟人、香港故事，K1–P3 SEN 双语。","100 history units with animated shorts: ancient China, world figures, Hong Kong stories.","https://matthewksc1219.github.io/little-history-explorers/","little-history-explorers"],
 ["sen","live","v2.2.1","快樂小商場","快乐小商场","Happy Mini Mall","商場／小店／街市模擬行街購物，學港幣找續同電子錢包，顧客／店員雙模式。","商场／小店／街市模拟行街购物，学港币找续和电子钱包，顾客／店员双模式。","Walk-and-shop mall, small-shop and market scenes; HKD change and e-wallet practice.","https://matthewksc1219.github.io/happy-mini-mall/","happy-mini-mall"],
 ["sen","live","P7.1","聖經小精靈冒險島","圣经小精灵冒险岛","Bible Quest","100 個有聲繪本故事連動畫短片、精靈進化同主日學老師模式。","100 个有声绘本故事连动画短片、精灵进化和主日学老师模式。","100 narrated picture-book stories with animated shorts and Sunday-school mode.","https://matthewksc1219.github.io/bible-quest/","bible-quest"],
-["sen","live","P8","快樂時鐘樂園","快乐时钟乐园","Happy Clock Land","時針分針雙編碼學睇時間，四大模式、生活倒數同拖針探索。","时针分针双编码学看时间，四大模式、生活倒数和拖针探索。","Learn to tell time with dual-coded hands, countdowns and drag-the-hands play.","https://matthewksc1219.github.io/happy-clock-land/","happy-clock-land"],
+["sen","live","P9","快樂時鐘樂園","快乐时钟乐园","Happy Clock Land","時針分針雙編碼學睇時間，四大模式、生活倒數同拖針探索。","时针分针双编码学看时间，四大模式、生活倒数和拖针探索。","Learn to tell time with dual-coded hands, countdowns and drag-the-hands play.","https://matthewksc1219.github.io/happy-clock-land/","happy-clock-land"],
 ["sen","live","v2.0.0","奇幻數字探險樂園","奇幻数字探险乐园","Number Adventure Park","數字地圖、十格陣、位值積木，三語發音跟讀學數學。","数字地图、十格阵、位值积木，三语发音跟读学数学。","Number maps, ten-frames and place-value blocks with trilingual audio.","https://matthewksc1219.github.io/number-adventure-park/","number-adventure-park"],
 ["sen","repo","—","每日圖卡表","每日图卡表","SEN Visual Timetable","SEN 每日流程圖卡表，幫小朋友睇住一日安排。","SEN 每日流程图卡表，帮小朋友看清一日安排。","Visual daily timetable cards for SEN learners.",null,"sen-visual-schedule"],
 ["sen","building","研究中","SEN 視覺時間表","SEN 视觉时间表","SEN Visual Timetable (research)","SEN 視覺時間表研究文件，程式製作中，公開倉庫。","SEN 视觉时间表研究文件，程式制作中，公开仓库。","SEN visual timetable research; app in development, public repo.",null,"sen-visual-timetable"],
 ["sen","live","—","伴讀 HK","伴读 HK","BanDu HK","家長陪子女溫習：K1 至中六、照顧 SEN 需要，默書助手同今日溫習，資料只存裝置。","家长陪子女温习：K1 至中六、照顾 SEN 需要，默书助手和今日温习，资料只存装置。","Parent-child revision platform for K1 to S6, SEN-friendly, dictation helper, data stays on device.","https://matthewksc1219.github.io/bandu-hk/","bandu-hk"],
-["sen","live","v0.3.0","365 聖經漫畫大冒險","365 圣经漫画大冒险","BibleYear Quest","一年讀完整本聖經漫畫旅程：三程度、七 SEN 版本、冒險地圖同真旁白，首 30 日已上線。","一年读完整本圣经漫画旅程：三程度、七 SEN 版本、冒险地图和真旁白，首 30 日已上线。","One-year Bible comic journey: three levels, seven SEN versions, adventure map, real narration.","https://matthewksc1219.github.io/bibleyear-quest/","bibleyear-quest"],
-["sen","live","v1.1.0","SEN轉銜護照","SEN转衔护照","Transition Passport HK","家長自持化名轉銜檔案、SENCO 會議包、升小升中交接一頁紙，加密備份、孩子自己點講、轉銜倒數，只存裝置唔上傳，冇廣告 MIT 開源。","家长自持化名转衔档案、SENCO 会议包、升小升中交接一页纸，加密备份、孩子自己怎么说、转衔倒数，只存装置不上载，无广告 MIT 开源。","Parent-held pseudonymous transition passport, SENCO meeting pack, one-page handover, encrypted backup and transition countdown. On-device only, no ads, MIT.","https://matthewksc1219.github.io/transition-passport-hk/","transition-passport-hk"],
+["sen","live","v0.9.1","365 聖經漫畫大冒險","365 圣经漫画大冒险","BibleYear Quest","一年讀完整本聖經漫畫旅程：三程度、七 SEN 版本、冒險地圖同真旁白，首 30 日已上線。","一年读完整本圣经漫画旅程：三程度、七 SEN 版本、冒险地图和真旁白，首 30 日已上线。","One-year Bible comic journey: three levels, seven SEN versions, adventure map, real narration.","https://matthewksc1219.github.io/bibleyear-quest/","bibleyear-quest"],
+["sen","live","v1.5.0","SEN轉銜護照","SEN转衔护照","Transition Passport HK","家長自持化名轉銜檔案、SENCO 會議包、升小升中交接一頁紙，加密備份、孩子自己點講、轉銜倒數，只存裝置唔上傳，冇廣告 MIT 開源。","家长自持化名转衔档案、SENCO 会议包、升小升中交接一页纸，加密备份、孩子自己怎么说、转衔倒数，只存装置不上载，无广告 MIT 开源。","Parent-held pseudonymous transition passport, SENCO meeting pack, one-page handover, encrypted backup and transition countdown. On-device only, no ads, MIT.","https://matthewksc1219.github.io/transition-passport-hk/","transition-passport-hk"],
 ["org","repo","v1.4.0","聚好管家","聚好管家","GatherSteward","教會／機構活動報名、點名、義工排班、奉獻紀錄同報表，零廣告。","教会／机构活动报名、点名、义工排班、奉献记录和报表，零广告。","Church and NGO events, attendance, rosters, giving records and reports. No ads.",null,"gathersteward"],
 ["org","live","v1.1.0","學伴橋","学伴桥","LearnBridge Hub","SEN／兒童學習機構後台：派功課、全班進度、家長週報，零追蹤。","SEN／儿童学习机构后台：派功课、全班进度、家长周报，零追踪。","SEN learning hub for teachers: assignments, class progress, parent reports.","https://matthewksc1219.github.io/learnbridge-hub/","learnbridge-hub"],
-["org","live","v1.0.0","護老伴","护老伴","CareMate HK","長者照顧者平台：藥物庫存、覆診清單、社區資源、緊急聯絡卡。","长者照顾者平台：药物库存、复诊清单、社区资源、紧急联络卡。","Elder-care companion: medication stock, clinic checklists, community resources.","https://matthewksc1219.github.io/caremate-hk/","caremate-hk"],
+["org","live","v1.0.1","護老伴","护老伴","CareMate HK","長者照顧者平台：藥物庫存、覆診清單、社區資源、緊急聯絡卡。","长者照顾者平台：药物库存、复诊清单、社区资源、紧急联络卡。","Elder-care companion: medication stock, clinic checklists, community resources.","https://matthewksc1219.github.io/caremate-hk/","caremate-hk"],
 ["org","repo","v2.0.2","街坊小店一站式","街坊小店一站式","ShopTill HK","小商戶收銀、庫存、會員、WhatsApp 落單同電子收據。","小商户收银、库存、会员、WhatsApp 下单和电子收据。","Small-shop till, inventory, members, WhatsApp orders and e-receipts.",null,"mini-pos-change"],
-["org","live","v2.0.0","守網安檢","守网安检","ShieldPosture HK","機構網絡保安一鍵掃描、漏洞報告、網絡圖，永不賣廣告。","机构网络保安一键扫描、漏洞报告、网络图，永不卖广告。","One-tap security posture scans, vulnerability reports and network diagrams.","https://matthewksc1219.github.io/shieldposture-hk/","shieldposture-hk"],
-["org","live","v1.0.0","會記通","会记通","MeetingNote HK","廣東話會議錄音轉文字，決議待辦自動抽取，五種紀要範本。","广东话会议录音转文字，决议待办自动抽取，五种纪要范本。","Cantonese meeting transcription with decisions, action items and templates.","https://matthewksc1219.github.io/meeting-note-hk/","meeting-note-hk"],
+["org","live","v2.1.0","守網安檢","守网安检","ShieldPosture HK","機構網絡保安一鍵掃描、漏洞報告、網絡圖，永不賣廣告。","机构网络保安一键扫描、漏洞报告、网络图，永不卖广告。","One-tap security posture scans, vulnerability reports and network diagrams.","https://matthewksc1219.github.io/shieldposture-hk/","shieldposture-hk"],
+["org","live","v1.0.1","會記通","会记通","MeetingNote HK","廣東話會議錄音轉文字，決議待辦自動抽取，五種紀要範本。","广东话会议录音转文字，决议待办自动抽取，五种纪要范本。","Cantonese meeting transcription with decisions, action items and templates.","https://matthewksc1219.github.io/meeting-note-hk/","meeting-note-hk"],
 ["org","repo","v1.0.0","伴行個案通","伴行个案通","CaseCompass HK","NGO 社福個案管理，永不賣廣告，公開倉庫開源。","NGO 社福个案管理，永不卖广告，公开仓库开源。","NGO social-service case management. No ads, open source.",null,"ngo-case-hub"],
 ["org","repo","v1.0.0","校務一站通","校务一站通","SchoolAdmin Hub","學校行政一站式，兒童永不賣廣告，公開倉庫開源。","学校行政一站式，儿童永不卖广告，公开仓库开源。","School administration hub. No ads for children, open source.",null,"school-admin-hub"],
 ["org","repo","v1.0.1","樓管好幫手","楼管好帮手","PropertyOwnersHub","物業法團管理幫手，公開倉庫開源。","物业法团管理帮手，公开仓库开源。","Property owners corporation management helper, open source.",null,"property-owners-hub"],
@@ -127,14 +127,14 @@ const APPS=[
 ["org","repo","v1.0.0","補好管家","补好管家","TutorCentre Hub","補習中心管理，兒童永不賣廣告，公開倉庫開源。","补习中心管理，儿童永不卖广告，公开仓库开源。","Tutoring centre management. No ads for children, open source.",null,"tutorcentre-hub"],
 ["org","repo","v1.0.1","義工配對站","义工配对站","VolunteerMatch Hub","義工配對，教會模式永不賣廣告，公開倉庫開源。","义工配对，教会模式永不卖广告，公开仓库开源。","Volunteer matching; church mode never shows ads, open source.",null,"volunteer-match-hub"],
 ["tools","repo","v2.9.1","碟轉影","碟转影","DiscToVideo","DVD／VCD／未加密藍光轉影片檔，音軌字幕任揀，流暢優先。","DVD／VCD／未加密蓝光转影片档，音轨字幕任选，流畅优先。","Convert DVD, VCD and unencrypted Blu-ray discs to video files.",null,"disc2video"],
-["tools","repo","v1.2.0","批量影音工坊","批量影音工坊","BatchMedia Pro","批量影片／音檔轉檔，用途預設卡一鍵完成，進階編碼齊全。","批量影片／音档转档，用途预设卡一键完成，进阶编码齐全。","Batch video and audio conversion with one-tap presets and pro codecs.",null,"batchmedia-pro"],
+["tools","repo","v1.3.0","批量影音工坊","批量影音工坊","BatchMedia Pro","批量影片／音檔轉檔，用途預設卡一鍵完成，進階編碼齊全。","批量影片／音档转档，用途预设卡一键完成，进阶编码齐全。","Batch video and audio conversion with one-tap presets and pro codecs.",null,"batchmedia-pro"],
 ["tools","repo","v1.2.0","壓縮鍛造坊","压缩锻造坊","ArchiveForge Pro","ZIP／7z／TAR 壓縮解壓、加密、分割復原，普通／進階雙模式。","ZIP／7z／TAR 压缩解压、加密、分割复原，普通／进阶双模式。","Compress and extract ZIP, 7z and TAR with encryption and recovery.",null,"archiveforge-pro"],
-["tools","repo","v1.1.0","掃得清","扫得清","ScanClear Pro","文件掃描＋繁簡英 OCR，本機優先，輸出可搜尋 PDF。","文件扫描＋繁简英 OCR，本机优先，输出可搜索 PDF。","Document scanning with on-device OCR and searchable PDF export.",null,"scanclear-pro"],
+["tools","repo","v1.1.1","掃得清","扫得清","ScanClear Pro","文件掃描＋繁簡英 OCR，本機優先，輸出可搜尋 PDF。","文件扫描＋繁简英 OCR，本机优先，输出可搜索 PDF。","Document scanning with on-device OCR and searchable PDF export.",null,"scanclear-pro"],
 ["tools","repo","v1.3.1","匯冊匠","汇册匠","FolioBinder","文件圖片合併排版成書：章節、封面、目錄、OCR，輸出 PDF／EPUB。","文件图片合并排版成书：章节、封面、目录、OCR，输出 PDF／EPUB。","Merge documents and images into a typeset book, PDF or EPUB.",null,"foliobinder"],
 ["tools","live","v1.1.1","雙向檔站","双向档站","TwinPort Sync Pro","檔案同步備份＋FTP／SFTP／WebDAV 傳輸，iPad PWA 都用到。","档案同步备份＋FTP／SFTP／WebDAV 传输，iPad PWA 都能用。","File sync and backup plus FTP, SFTP and WebDAV transfer.","https://matthewksc1219.github.io/twinport-sync-pro/","twinport-sync-pro"],
 ["tools","repo","v1.1.2","一影即證","一影即证","PhotoCert Studio","證件相製作，相片全程本機唔上傳，護照／回鄉證規格。","证件相制作，相片全程本机不上载，护照／回乡证规格。","ID photo maker, fully on-device, passport and permit sizes.",null,"id-photo-maker"],
-["tools","repo","v1.1.0","PDF百寶箱","PDF百宝箱","PDF One-Stop Tools","PDF 合併、拆分、檢查清理同元數據修改，本機完成。","PDF 合并、拆分、检查清理和元数据修改，本机完成。","Merge, split, check and clean PDFs locally.",null,"pdf-toolkit-pro"],
-["tools","repo","—","QR安心掃","QR安心扫","QR Safety Check","掃 QR 前先檢查連結安全，唔怕中伏。","扫 QR 前先检查连结安全，不怕中招。","Check QR link safety before opening.",null,"qr-safety-check"],
+["tools","repo","v1.1.1","PDF百寶箱","PDF百宝箱","PDF One-Stop Tools","PDF 合併、拆分、檢查清理同元數據修改，本機完成。","PDF 合并、拆分、检查清理和元数据修改，本机完成。","Merge, split, check and clean PDFs locally.",null,"pdf-toolkit-pro"],
+["tools","repo","v1.0.3","QR安心掃","QR安心扫","QR Safety Check","掃 QR 前先檢查連結安全，唔怕中伏。","扫 QR 前先检查连结安全，不怕中招。","Check QR link safety before opening.",null,"qr-safety-check"],
 ["tools","repo","v1.0.0","安心藥卡","安心药卡","Elder Medication Card","長者食藥卡，大字清楚，永不賣廣告。","长者食药卡，大字清楚，永不卖广告。","Medication card for elders. No ads, ever.",null,"elder-care-card"],
 ["tools","repo","v1.0.1","證件相製作","证件相制作","HK ID Photo Maker","香港證件相製作，冇廣告、MIT 開源，公開倉庫。","香港证件相制作，无广告、MIT 开源，公开仓库。","Hong Kong ID photo maker. No ads, MIT, public repo.",null,"hk-id-photo-maker"],
 ["tools","repo","v1.0.0","QR 防騙檢查","QR 防骗检查","QR Anti-Scam Checker","掃 QR 前檢查連結防騙，冇廣告、MIT 開源，公開倉庫。","扫 QR 前检查连结防骗，无广告、MIT 开源，公开仓库。","Check QR links for scams before opening. No ads, MIT, public repo.",null,"qr-anti-scam-checker"],
@@ -146,18 +146,18 @@ const APPS=[
 ["media","repo","v1.2.3","舊相回光","旧相回光","Mendlume Studio","相片修復同無損增強：褪色、刮痕、紅眼，本機優先。","相片修复和无损增强：褪色、刮痕、红眼，本机优先。","Photo restoration and lossless enhancement, on-device first.",null,"photo-enhance-pro"],
 ["media","live","v1.5.0","精剪工坊","精剪工坊","EssenceCut Studio","長片精華剪接台：多段長片自動剪精華、必有重點字、多 AI 分工、字幕高亮、Timeline 微調。","长片精华剪接台：多段长片自动剪精华、必有重点字、多 AI 分工、字幕高亮、Timeline 微调。","Long-video Essence Desk: multi-video auto highlights, must-have keywords, multi-AI roles, highlighted captions, timeline fine-tuning.","https://matthewksc1219.github.io/essencecut-studio/","essencecut-studio"],
 ["media","repo","v1.0.1","粵聲工坊","粤声工坊","Cantonese Content Studio","廣東話字幕、語音整理、短片包裝，幫教會機構批量做片。冇廣告、MIT 開源，公開倉庫。","广东话字幕、语音整理、短片包装，帮教会机构批量做片。无广告、MIT 开源，公开仓库。","Cantonese subtitles, voice tidy-up and short-video packaging. No ads, MIT, public repo.",null,"cantonese-content-studio"],
-["media","repo","v1.0.0","字幕三語通","字幕三语通","Trilingual Subtitle Assistant","繁簡英字幕助手，本地完成。","繁简英字幕助手，本地完成。","Traditional, Simplified and English subtitle assistant.",null,"subtitle-trilingual"],
+["media","repo","v1.1.1","字幕三語通","字幕三语通","Trilingual Subtitle Assistant","繁簡英字幕助手，本地完成。","繁简英字幕助手，本地完成。","Traditional, Simplified and English subtitle assistant.",null,"subtitle-trilingual"],
 ["media","repo","v1.0.0","粵語聲記","粤语声记","Cantonese Voice Organizer","粵語語音整理，錄音變文字筆記。","粤语语音整理，录音变文字笔记。","Cantonese voice note organiser.",null,"cantonese-voice-organizer"],
 ["media","building","第一集","基督教動畫系列","基督教动画系列","Christian Animation Series","舊約聖經動畫，每集約 2 分鐘，第一集《起初》待終驗。","旧约圣经动画，每集约 2 分钟，第一集《起初》待终验。","Old Testament anime series, about two minutes per episode.",null,null],
 ["media","local","—","動漫提示詞工坊","动漫提示词工坊","Anime Prompt Studio","兩者兼備版動漫提示詞網站，待試用。","两者兼备版动漫提示词网站，待试用。","Anime prompt crafting site, awaiting trial.",null,null],
 ["media","live","v2.5.0","逐幀工坊","逐帧工坊","AniStage Studio","AI 動畫平台：零基礎逐步引導、一鍵成片、批量變體、字幕樣式庫，全 BYOK 冇廣告。","AI 动画平台：零基础逐步引导、一键成片、批量变体、字幕样式库，全 BYOK 没广告。","AI animation platform: beginner guidance, one-click films, batch variants, BYOK, no ads.","https://matthewksc1219.github.io/anistage-studio/","anistage-studio"],
-["media","live","v1.2.0","緣影工坊","缘影工坊","WedFilm Studio","AI 婚禮影片：關鍵詞配空鏡、廣東話旁白、批量多尺寸，免費開源冇廣告。","AI 婚礼影片：关键词配空镜、广东话旁白、批量多尺寸，免费开源没广告。","AI wedding films: keyword B-roll, Cantonese narration, multi-size batch, free and open source.","https://matthewksc1219.github.io/wedfilm-studio/","wedfilm-studio"],
-["exam","live","v1.4.1","AZ-802 備考平台","AZ-802 备考平台","AZ-802 Interactive Academy","繁中備考全英文 AZ-802：10 模塊、模擬考、翻卡錯題本。","繁中备考全英文 AZ-802：10 模块、模拟考、翻卡错题本。","Prepare for AZ-802 in Chinese: modules, mock exams, flashcards.","https://matthewksc1219.github.io/az802-interactive-academy/","az802-interactive-academy"],
-["exam","live","v1.5.9","CCNA 備考平台","CCNA 备考平台","CCNA Interactive Academy","CCNA 200-301 備考：12 模塊、IOS 模擬器、子網練習、模擬考。","CCNA 200-301 备考：12 模块、IOS 模拟器、子网练习、模拟考。","CCNA 200-301 prep with IOS simulator, subnet drills and mock exams.","https://matthewksc1219.github.io/ccna-interactive-academy/","ccna-interactive-academy"],
+["media","live","v2.1.0","囍影製作","囍影制作","JoyWed Studio","AI 婚禮影片：關鍵詞配空鏡、廣東話旁白、批量多尺寸，免費開源冇廣告。","AI 婚礼影片：关键词配空镜、广东话旁白、批量多尺寸，免费开源没广告。","AI wedding films: keyword B-roll, Cantonese narration, multi-size batch, free and open source.","https://matthewksc1219.github.io/wedfilm-studio/","wedfilm-studio"],
+["exam","live","v18","AZ-802 備考平台","AZ-802 备考平台","AZ-802 Interactive Academy","繁中備考全英文 AZ-802：10 模塊、模擬考、翻卡錯題本。","繁中备考全英文 AZ-802：10 模块、模拟考、翻卡错题本。","Prepare for AZ-802 in Chinese: modules, mock exams, flashcards.","https://matthewksc1219.github.io/az802-interactive-academy/","az802-interactive-academy"],
+["exam","live","v1.6.3","CCNA 備考平台","CCNA 备考平台","CCNA Interactive Academy","CCNA 200-301 備考：12 模塊、IOS 模擬器、子網練習、模擬考。","CCNA 200-301 备考：12 模块、IOS 模拟器、子网练习、模拟考。","CCNA 200-301 prep with IOS simulator, subnet drills and mock exams.","https://matthewksc1219.github.io/ccna-interactive-academy/","ccna-interactive-academy"],
 ["exam","live","v1.1.0","續學橋","续学桥","CertPath Hub","持續進修總樞紐：證書目錄、自定計劃、跨證書進度。","持续进修总枢纽：证书目录、自定计划、跨证书进度。","Certification hub: catalogue, personal plans, cross-cert progress.","https://matthewksc1219.github.io/certpath-hub/","certpath-hub"],
 ["exam","live","v1.1.0","證途鑄考","证途铸考","CertAnvil Studio","考試備考通用引擎：範本包、配速、模擬考、翻卡錯題。","考试备考通用引擎：范本包、配速、模拟考、翻卡错题。","Reusable exam-prep engine with template packs and mock exams.","https://matthewksc1219.github.io/cert-anvil-studio/","cert-anvil-studio"],
 ["community","live","冇廣告版","港里知服務站","港里知服务站","HK District Service Hub","街坊有事，一站搞掂：到站、地區服務、官方開放數據。冇廣告版。","街坊有事，一站搞掂：到站、地区服务、官方开放数据。无广告版。","Neighbourhood one-stop: arrivals, district services, open data. No ads.","https://hk-district.pages.dev",null],
-["community","repo","v1.0.0","通告小管家","通告小管家","School Notice Helper","學校通告家長助手，整理通告唔怕漏。","学校通告家长助手，整理通告不怕漏。","School notice helper for parents.",null,"school-notice-helper"],
+["community","repo","v1.0.1","通告小管家","通告小管家","School Notice Helper","學校通告家長助手，整理通告唔怕漏。","学校通告家长助手，整理通告不怕漏。","School notice helper for parents.",null,"school-notice-helper"],
 ["community","private","原型","心安伴","心安伴","Xin An Ban","情緒陪伴內部原型：「唔使急，我陪你慢慢定落嚟」。私人倉庫，唔公開。","情绪陪伴内部原型：「不用急，我陪你慢慢定下来」。私人仓库，不公开。","Emotional-companion prototype. Private repository, not public.",null,null],
 ["community","internal","25/89 課","成長健康學堂","成长健康学堂","Sex Education Platform","幼兒至長者 89 課性教育教材，動畫學習卡，專家審核前唔公開。","幼儿至长者 89 课性教育教材，动画学习卡，专家审核前不公开。","89-lesson sex-education platform, pending expert review.",null,null],
 ["community","live","—","性教育教材平台","性教育教材平台","Sex Education Platform HK","封閉系統：管理員加帳號、密碼登入、按年齡分層，教材待專家審核，公開頁只放登入封面。","封闭系统：管理员加账号、密码登录、按年龄分层，教材待专家审核，公开页只放登录封面。","Closed system: admin accounts, password login, age layers; materials pending expert review.","https://matthewksc1219.github.io/sex-education-demo-hk/","sex-education-demo-hk"],
@@ -166,7 +166,9 @@ const APPS=[
 ["community","internal","—","光鹽智能集團營運中心","光盐智能集团营运中心","LightSalt Operations Centre","光鹽智能集團內部營運平台，核心平台目標 2027 年上線。","光盐智能集团内部营运平台，核心平台目标 2027 年上线。","LightSalt internal operations platform, launching 2027.",null,null],
 ["community","internal","—","穩健投資研究台","稳健投资研究台","Investment Research Desk","唯讀股票研究、估值、回測同警報，待富途授權。","只读股票研究、估值、回测和警报，待富途授权。","Read-only stock research, valuation, backtests and alerts.",null,null],
 ["community","live","v1.2.0","家傭溝通圖卡","家佣沟通图卡","HomeHelper Talk Cards HK","105 張圖卡廣東話／Tagalog／Bahasa 雙向溝通，粵語拼音 Jyutping 全卡、面對面分屏、買餸場景、組句條，大字全屏加朗讀，尊重勞工，唔做糧單考勤，冇廣告 MIT 開源。","105 张图卡广东话／Tagalog／Bahasa 双向沟通，粤语拼音 Jyutping 全卡、面对面分屏、买菜场景、组句条，大字全屏加朗读，尊重劳工，不做粮单考勤，无广告 MIT 开源。","105 talk cards in Cantonese, Tagalog and Bahasa with Jyutping on every card, face-to-face split screen, market scene pack and sentence strip. Large-print display and read-aloud. No ads, MIT.","https://matthewksc1219.github.io/homehelper-talk-cards-hk/","homehelper-talk-cards-hk"],
-["community","live","v1.1.0","照顧者交更本","照顾者交更本","CareHandover HK","家庭照顧者交更、探訪、覆診一頁紙，本地優先唔上傳，冇廣告 MIT 開源。","家庭照顾者交更、探访、复诊一页纸，本地优先不上载，无广告 MIT 开源。","Caregiver handover, visit and clinic one-pager, local-first, no upload. No ads, MIT.","https://matthewksc1219.github.io/carehandover-hk/","carehandover-hk"]
+["community","live","v1.4.0","照顧者交更本","照顾者交更本","CareHandover HK","家庭照顧者交更、探訪、覆診一頁紙，本地優先唔上傳，冇廣告 MIT 開源。","家庭照顾者交更、探访、复诊一页纸，本地优先不上载，无广告 MIT 开源。","Caregiver handover, visit and clinic one-pager, local-first, no upload. No ads, MIT.","https://matthewksc1219.github.io/carehandover-hk/","carehandover-hk"],
+["community","live","v1.0.1","敬拜投影台","敬拜投影台","WorshipStage HK","iPad 敬拜投影：經文歌詞即場大字投影、Slide 編輯、預覽直播分離、媒體匯入，冇廣告 MIT 開源。","iPad 敬拜投影：经文歌词即场大字投影、Slide 编辑、预览直播分离、媒体汇入，无广告 MIT 开源。","iPad worship projection: scripture and lyrics, slide editing, preview/live take and media import. No ads, MIT.","https://matthewksc1219.github.io/worshipstage-hk/","worshipstage-hk"],
+["community","building","v1.0.0","Presenter 簡化投影","Presenter 简化投影","Presenter HK","原版簡化複刻投影程式：歌單、經文、文字大字投影，上載中未上線。","原版简化复刻投影程式：歌单、经文、文字大字投影，上载中未上线。","Simplified presenter replica: playlists, scripture and large-text projection. Upload in progress, not yet live.","",""]
 ];
 const CATS=["sen","org","tools","media","exam","community"];
 const I18N={
