@@ -1,4 +1,5 @@
 # 應用程式總覽 App Overview HK
+- v1.4.45（2026-12-21）：初中全科學習站 JuniorQuest HK 卡補 GitHub 連結（公開倉庫 juniorquest-hk 源碼已上載，Cloudflare Pages 主站 https://juniorquest-hk.pages.dev/）。總數 81、已上線 50。
 - v1.4.44（2026-12-21）：加入全科小探險 AllSubject Quest HK v1.0.0（SEN 學習，P1–P6 11 科筆記／重點／工作紙／默書／小遊戲／AI 改卷，照顧 SEN；Cloudflare Pages 主站 https://allsubject-quest-hk.pages.dev/ 已實測 200 同安全標頭，GitHub 公開倉庫 allsubject-quest-hk 源碼）。總數 81、已上線 50。
 - v1.4.43（2026-12-21）：加入初中全科學習站 JuniorQuest HK v1.0.0（SEN 學習，S1–S3 17 科筆記／工作紙／默書／小遊戲／AI 改卷；Cloudflare Pages 主站 https://juniorquest-hk.pages.dev/ 已實測 200 同安全標頭；GitHub 公開倉庫 juniorquest-hk 建倉待完成，暫唔作假連結）。總數 80、已上線 49。
 - v1.4.42（2026-12-21）：加入升學面試練習室 Interview Practice Studio HK v1.0.0（升小升中 24 題原創情境、廣東話英文、家長溫和評分表，唔用學校真題、唔保證取錄；GitHub＋Pages 已實測 v1.0.0）。總數 79、已上線 48。
