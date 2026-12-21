@@ -1,4 +1,5 @@
 # 應用程式總覽 App Overview HK
+- v1.4.49（2026-12-21）：默書陪跑台 Dictation Buddy HK v1.0.0 已公開上線（GitHub Pages https://matthewksc1219.github.io/dictation-buddy-hk/ 實測，公開倉庫 dictation-buddy-hk，MIT），卡狀態由本地完成改已上線並加程式／GitHub 連結。總數 81、已上線 51。
 - v1.4.48（2026-12-21）：通告日程一站通 v2.0.1 影相修復（影相大掣直接開相機、影完自動辨識整理），Pages 實測見新掣。
 - v1.4.47（2026-12-21）：全科小探險 AllSubject Quest HK 更新 v1.1.0（題庫擴充、筆記簡英摘要、溫習計劃閃卡、每科第二款遊戲、家長週報），Cloudflare 主站實測。
 - v1.4.46（2026-12-21）：默書陪跑台 Dictation Buddy HK 正式名稱更新（Kenny 揀定，前稱功課默書陪跑台）；v1.0.0 本地完成，公開倉庫 dictation-buddy-hk 遠端未核實到，狀態維持本地、唔作假連結，待上載 Pages 後改已上線。總數 81、已上線 50。
