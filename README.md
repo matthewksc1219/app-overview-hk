@@ -1,4 +1,5 @@
 # 應用程式總覽 App Overview HK
+- v1.4.48（2026-12-21）：通告日程一站通 v2.0.1 影相修復（影相大掣直接開相機、影完自動辨識整理），Pages 實測見新掣。
 - v1.4.47（2026-12-21）：全科小探險 AllSubject Quest HK 更新 v1.1.0（題庫擴充、筆記簡英摘要、溫習計劃閃卡、每科第二款遊戲、家長週報），Cloudflare 主站實測。
 - v1.4.46（2026-12-21）：默書陪跑台 Dictation Buddy HK 正式名稱更新（Kenny 揀定，前稱功課默書陪跑台）；v1.0.0 本地完成，公開倉庫 dictation-buddy-hk 遠端未核實到，狀態維持本地、唔作假連結，待上載 Pages 後改已上線。總數 81、已上線 50。
 - v1.4.45（2026-12-21）：初中全科學習站 JuniorQuest HK 卡補 GitHub 連結（公開倉庫 juniorquest-hk 源碼已上載，Cloudflare Pages 主站 https://juniorquest-hk.pages.dev/）。總數 81、已上線 50。
