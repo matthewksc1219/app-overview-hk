@@ -1,4 +1,5 @@
 # 應用程式總覽 App Overview HK
+- v1.4.52（2026-12-21）：升學面試練習室 Interview Practice Studio HK 三批改善完成更新 v1.3.0（64題十類、錄音回放、SVG插圖、模擬流程、普通話、小步建議、列印卡、多檔案、家長自訂題、英文跟讀、名稱初步查核），GitHub Pages 實測 v1.3.0。
 - v1.4.51（2026-12-21）：初中全科學習站 JuniorQuest HK 更新 v1.1.0（44 項核實資源、153 筆記簡英摘要、溫習計劃器、閃卡、每科第二遊戲、教師派卷碼 QR、家長週報、全站搜尋、AI 準則範本），Cloudflare 主站實測。
 - v1.4.50（2026-12-21）：全科小探險 AllSubject Quest HK 更新 v1.2.0（掌握度地圖、默書詞庫、教師派卷碼 QR、筆記圖解、多檔案、升小升中銜接、全站搜尋、AI 準則範本、離線列印包），Cloudflare 主站實測。
 - v1.4.49（2026-12-21）：默書陪跑台 Dictation Buddy HK v1.0.0 已公開上線（GitHub Pages https://matthewksc1219.github.io/dictation-buddy-hk/ 實測，公開倉庫 dictation-buddy-hk，MIT），卡狀態由本地完成改已上線並加程式／GitHub 連結。總數 81、已上線 51。
