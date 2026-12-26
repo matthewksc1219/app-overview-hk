@@ -1,4 +1,5 @@
 # 應用程式總覽 App Overview HK
+- v1.4.84（2026-12-26）：加入考牌通 ExamPass HK v1.0.0（考試進修，21 科 210 條原創題、計時模擬、錯題簿，免登入冇廣告 PWA；GitHub Pages https://matthewksc1219.github.io/exampass-hk/ 已實測，公開倉庫 exampass-hk，MIT）。總數 97、已上線 63。
 - v1.4.54（2026-12-21）：全科小探險 AllSubject Quest HK 更新 v1.4.0 內容深度批（題型多樣化、逐年級筆記132篇、朗讀跟讀錄音、跨科專題、錯題本、課堂投屏、家長引導卡、懶載入、WCAG審核），Cloudflare 主站實測。
 - v1.4.53（2026-12-21）：升學面試練習室 Interview Practice Studio HK 三批改善完成更新 v1.3.0（64題十類、錄音回放、SVG插圖、模擬流程、普通話、小步建議、列印卡、多檔案、家長自訂題、英文跟讀、名稱初步查核），GitHub Pages 實測 v1.3.0。
 - v1.4.51（2026-12-21）：初中全科學習站 JuniorQuest HK 更新 v1.1.0（44 項核實資源、153 筆記簡英摘要、溫習計劃器、閃卡、每科第二遊戲、教師派卷碼 QR、家長週報、全站搜尋、AI 準則範本），Cloudflare 主站實測。
